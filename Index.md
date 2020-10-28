@@ -1,3 +1,7 @@
-1.  Memes de Kirby
-2.  Memes de Mario
-3.  Memes de Sonic
+1.  Inicios del meme
+2.  Memes de juegos
+>   Memes de Kirby
+
+>   Memes de Mario
+
+>   Memes de Sonic
